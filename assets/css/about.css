@@ -1,0 +1,274 @@
+.nav-links .about a {
+    color: rgb(167, 24, 24);
+    font-weight: bold;
+    border-bottom: 2px solid rgb(167, 24, 24); /* خط تحت Home */
+  padding-bottom: 5px; /* مسافة صغيرة بين النص والخط */
+}
+.About-info {
+    text-align: center;
+    padding: 60px 20px;
+   background-color: #423761;
+    margin-bottom: 20px;
+    color: #fff;
+}
+.About-info h1 {
+    font-size: 36px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+.About-info p {
+    font-size: 18px;
+    color: #ddd;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.about-container {
+    background-color: rgb(255, 255, 255);
+    padding: 40px 20px 60px;
+    margin-top: 20px;
+}
+.about-container h2 {
+    font-size: 2.5rem;
+    color: rgb(73, 26, 26);
+    margin-top: 50px;
+    font-family: "Merriweather", "Playfair Display", serif;
+    display: inline;
+}
+.about-container h2 ::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 2px;
+    background-color: rgb(167, 24, 24);
+    margin: 10px auto; /* توسيط الخط */
+}
+.about-container p {
+    font-size: 1.2rem;
+    color: rgb(50, 50, 50);
+    line-height: 1.6;
+    margin: 20px auto;
+    max-width: 800px;
+    font-family: Arial, sans-serif;
+    display: inline;
+    padding-top: 20px;
+}
+
+.about-item {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 10px;
+    width: calc(33.333% - 24px);
+    max-width: 500px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.our-story-container .about-image {
+    flex: 1 1 320px;
+    max-width: 700px;
+    min-height: 260px;
+    background: url(../images/brad-2Vl1JZFmtOw-unsplash.jpg) no-repeat center center/cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 0 10px;
+}
+/* ////////////////////////////////// */
+
+.mission-container {
+    width: 100%;
+    background-color: rgba(219, 215, 215, 0.6);
+    text-align: center;
+    margin-top: 50px;
+    padding: 40px 20px;
+}
+.mission-container h2 {
+    font-size: 2.5rem;
+    color: rgb(73, 26, 26);
+    font-family: "Merriweather", "Playfair Display", serif;
+    padding-top: 40px;
+    padding-bottom: 20px;
+    
+}
+.mission-container h2 ::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 2px;
+    background-color: rgb(167, 24, 24);
+    margin: 10px auto; /* توسيط الخط */
+}
+.mission-container .mission-p {
+    font-size: 1.2rem;
+    color: rgb(50, 50, 50);
+    line-height: 1.6;
+    margin: 20px auto;
+    max-width: 800px;
+    font-family: Arial, sans-serif;
+    display: inline-block;
+
+}
+.mission-info {
+    width: 100%;
+    max-width: 1100px;
+    margin: 10px auto 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.mission-item {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 10px;
+    width: calc(33.333% - 24px);
+    max-width: 360px;
+    height: auto;
+    transition: transform 0.3s ease;
+    padding: 20px;
+}
+.mission-item h3 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+    color: rgb(0, 0, 0);
+}
+.mission-item span {
+    font-size: 1rem;
+    color: rgb(50, 50, 50);
+    line-height: 1.6;
+    margin: 10px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.mission-item i {
+    width: 100px;
+    margin-top: 10px;
+    color: rgb(167, 24, 24);
+}
+.mission-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.team-container {
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top: 50px;
+    padding: 40px 20px;
+}
+.team-container h2 {
+    font-size: 2.5rem;
+    color: rgb(73, 26, 26);
+    font-family: "Merriweather", "Playfair Display", serif;
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+.team-container h2 ::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 2px;
+    background-color: rgb(167, 24, 24);
+    margin: 10px auto; /* توسيط الخط */
+}
+
+.team-members{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.team-member {
+    background-color: white;
+    width: calc(33.333% - 24px);
+    max-width: 320px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 10px;
+    transition: transform 0.3s ease;
+    text-align: center;
+    padding: 20px 10px 30px;
+}
+.team-member img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1024px) {
+    .about-item, .mission-item, .team-member { width: calc(50% - 24px); }
+    .About-info { padding: 50px 20px; }
+}
+
+@media (max-width: 768px) {
+    .About-info { padding: 40px 16px; }
+    .about-container { padding: 30px 16px; }
+    .about-item, .mission-item, .team-member { width: calc(100% - 24px); max-width: 720px; }
+    .our-story-container { display: flex; flex-direction: column-reverse; gap: 20px; align-items: center; }
+    .our-story-container .about-image { width: 100%; max-width: 920px; }
+}
+
+@media (max-width: 480px) {
+    .About-info h1 { font-size: 1.5rem; }
+    .About-info p { font-size: 0.95rem; }
+    .mission-item span { font-size: 0.95rem; }
+}
+.team-member h3 {
+    font-size: 1.5rem;
+    margin: 10px 0 5px 0;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.team-member p {
+    font-size: 1rem;
+    color: rgb(189, 15, 15);
+    line-height: 1.6;
+    margin: 0 10px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.team-member span {
+    display: block;
+    font-size: 1rem;
+    color: rgba(34, 33, 33, 0.7);
+    margin-top: 5px;
+}
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 70px;
+    background: rgba(255,255,255,.6);
+    padding-top: 40px !important;
+    transform: translateX(0%);
+    transition: 0.3s ease;
+    
+  }
+
+   nav ul li a{
+    font-size: .8rem !important;
+   }
+
+  nav ul.show {
+    transform: translateX(0);
+  }
+}
+.menu-btn{
+    display: none;
+}
